@@ -1,0 +1,117 @@
+/* Gaya umum */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f8fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #fff;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+    font-size: 2.2rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #dcdcdc;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Tentang Saya */
+#about {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#about h2 {
+    color: #1a1a2e;
+}
+
+/* Proyek */
+#projects {
+    background-color: #f0f2f5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.project img:hover {
+    transform: scale(1.05);
+}
+
+.project h3 {
+    margin-top: 15px;
+    color: #1a1a2e;
+}
+
+/* Kontak */
+#contact {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contact li {
+    margin: 8px 0;
+}
+
+#contact a {
+    color: #1a1a2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
